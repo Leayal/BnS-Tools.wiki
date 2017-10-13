@@ -1,6 +1,7 @@
 # Welcome to the BnS-Tools wiki!
 
 ## `.xmlpatch` file format:
+* The name of the file will be used to search for actual .xml file.
 * It's actually just an INI file, where:
   * [Section] name will be the `Search for` string.
   * Replace=**Value** will be the `Replace with` **Value** string.
@@ -9,6 +10,7 @@
 
 ### Example:
 To make a patch info file for BnSDat-Automation that turn on DPS Meter:
+- Create an INI with the filename `client.config2.xmlpatch`. This means search for file `client.config2.xml` inside the xml.dat file.
 ```ini
 [<option name="show-public-zone" value="n" />]
 Replace=<option name="show-public-zone" value="y" />
